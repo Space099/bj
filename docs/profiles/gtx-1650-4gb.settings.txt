@@ -1,0 +1,26 @@
+# Darner settings for a GTX 1650 with 4 GB of video memory (no DLSS, no ray tracing).
+# Copy over %LOCALAPPDATA%\darner\darner-settings.txt (or DARNER_HOME\darner-settings.txt)
+# with the game closed. Same file and format the F1 menu writes; "docs/gtx-1650-4gb.md"
+# says what each line is for. Not measured on a GTX 1650: a starting point, see the notes there.
+
+# Picture: what rig.rs picks for a card without DLSS (Series S, 1280x720 drawn, 1920x1080 shown).
+DARNER_MENU_PRESET=custom
+DARNER_MENU_CONSOLE=series-s
+DARNER_MENU_S_RES=720
+DARNER_MENU_DLSS=off
+DARNER_MENU_RT=off
+DARNER_MENU_FRAMEGEN=0
+
+# Frame pacing: the console's own 30 fps.
+DARNER_MENU_FPS=30
+
+# Video memory: cheapest textures, less card memory for copies of the title's memory,
+# more room left under the card's budget than the 512 MB default.
+DARNER_TEXTURE_QUALITY=low
+DARNER_MEMORY_CARD_MB=1536
+DARNER_SMALL_CARD_HEADROOM_MB=768
+DARNER_WINDOWS_BAR_MB=0
+
+# Shader preload (new in v2026.12.04.01, off by default): early and slow pipelines first.
+DARNER_PRELOAD_EARLY_FIRST=1
+DARNER_PRELOAD_SCHEDULE=1
